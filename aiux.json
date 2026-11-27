@@ -1,0 +1,17 @@
+{
+  "name": "CGSH Lux",
+  "projectId": "x_snc_cgsh_lux_cgsh_lux",
+  "basename": "cgsh-lux",
+  "srcDir": "src/lux",
+  "landing": "/home",
+  "experienceAcls": [
+    {"decision": "allow_if", "roles": ["x_snc_code_graph_h.viewer"]}
+  ],
+  "createAnalyticsApp": true,
+  "development": {
+    "token": ""
+  },
+  "build": {
+    "exclude": ["**/*.test.js", "**/test/**"]
+  }
+}

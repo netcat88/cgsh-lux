@@ -1,0 +1,15 @@
+{
+  "scope": "x_snc_cgsh_lux",
+  "scopeId": "df48336c9c826922f1f3afb21185ea37",
+  "name": "CGSH Lux",
+  "metadataDir": "src/plugin-xmls",
+  "appOutputDir": "dist-metadata/app",
+  "packageSourceCodeOnInstance": true,
+  "staticContent": {
+    "assets": {
+      "./public/**": {
+        "publicPath": "[$config.aiux.basename]/public"
+      }
+    }
+  }
+}
